@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Lessons · Free AI tools, tested so you don't have to</title>
+  <meta name="description" content="Free AI tool tutorials from the Pixel Lessons YouTube channel: free PDF guides, copy-paste prompts and the exact briefs behind every video.">
+  <meta property="og:title" content="Pixel Lessons · Free AI tools, tested so you don't have to">
+  <meta property="og:description" content="Free PDF guides, copy-paste prompts and the exact briefs behind every Pixel Lessons video.">
+  <meta property="og:image" content="og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="Pixelta.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <canvas class="trail" aria-hidden="true"></canvas>
+
+  <!-- ===== nav ===== -->
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Pixel Lessons home">
+      <img src="avatar.png" alt="" width="40" height="40">
+      <span>PIXEL<b>LESSONS</b></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="links">
+        <li><a href="#latest">Latest</a></li>
+        <li><a href="#guides">Free guides</a></li>
+        <li><a href="#prompts">Prompt lab</a></li>
+        <li><a href="#builder">Prompt builder</a></li>
+        <li><a href="#titles">Title cards</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-lime nav-cta magnetic" data-href="channel" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Subscribe
+    </a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <!-- ===== hero ===== -->
+    <section class="hero" aria-label="Intro">
+      <canvas id="game" aria-label="A pixel mini-game: the Pixel Lessons mascot runs through a pixel city. Press space or tap to jump."></canvas>
+      <div class="hero-inner">
+        <p class="kicker reveal"><span class="dot"></span> YouTube channel · AI tool tutorials</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="scramble" data-text="FREE AI TOOLS,">FREE AI TOOLS,</span></span>
+          <span class="line hl"><span class="scramble" data-text="TESTED FOR YOU.">TESTED FOR YOU.</span></span>
+        </h1>
+        <p class="hero-sub reveal">I test the AI tools so you don't have to, then share the <b>exact prompts</b>, settings and free PDF guides behind every video.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-lime magnetic" href="#guides">Get the free guides <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost magnetic" href="#prompts">Browse the prompts</a>
+        </div>
+        <div class="hud reveal" aria-live="polite">
+          <span>CLAUDE <b id="score">000000</b></span>
+          <span class="coin-ico"></span><b id="coins">×00</b>
+          <span class="hint"><kbd>SPACE</kbd> / tap to jump</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#latest" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ===== marquee ===== -->
+    <div class="marquee" aria-hidden="true"><div class="track">
+      <span>CLAUDE</span><i>✦</i><span>REMOTION</span><i>✦</i><span>8-BIT PIXEL</span><i>✦</i><span>3D CARTOON</span><i>✦</i><span>HAND-DRAWN</span><i>✦</i><span>PAVO AI</span><i>✦</i><span>DIGEN</span><i>✦</i><span>MODELSCOPE</span><i>✦</i><span>GOOGLE VIDS</span><i>✦</i><span>FREE PROMPTS</span><i>✦</i>
+      <span>CLAUDE</span><i>✦</i><span>REMOTION</span><i>✦</i><span>8-BIT PIXEL</span><i>✦</i><span>3D CARTOON</span><i>✦</i><span>HAND-DRAWN</span><i>✦</i><span>PAVO AI</span><i>✦</i><span>DIGEN</span><i>✦</i><span>MODELSCOPE</span><i>✦</i><span>GOOGLE VIDS</span><i>✦</i><span>FREE PROMPTS</span><i>✦</i>
+    </div></div>
+
+    <!-- ===== latest video ===== -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <p class="eyebrow">01 · Latest video</p>
+        <h2 class="scramble" data-text="CLAUDE + REMOTION">CLAUDE + REMOTION</h2>
+        <p class="sec-sub">Three completely different motion graphics styles, made using only Claude. No After Effects, no templates.</p>
+      </div>
+      <div class="latest">
+        <div class="thumb-stack" tabindex="0" aria-label="The three thumbnails for this video">
+          <img src="thumb-claude-did-this.jpg" alt="Thumbnail: Claude did this?! with three style panels" loading="lazy">
+          <img src="thumb-claude-made-this.jpg" alt="Thumbnail: Claude made this, 100% free" loading="lazy">
+          <img src="thumb-only-claude.jpg" alt="Thumbnail: Only Claude, 3 styles" loading="lazy">
+          <a class="play magnetic" data-href="video" href="#" target="_blank" rel="noopener" aria-label="Watch the video on YouTube"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></a>
+        </div>
+        <div class="latest-info">
+          <ol class="chapters">
+            <li><time>0:00</time>3 styles, only Claude</li>
+            <li><time>0:19</time>Why it works</li>
+            <li><time>0:44</time>Setup (5 minutes, once)</li>
+            <li><time>1:20</time>Style 1: 8-bit pixel</li>
+            <li><time>1:50</time>Style 2: 3D cartoon scene</li>
+            <li><time>2:37</time>Style 3: hand-drawn doodle</li>
+            <li><time>3:00</time>Side by side</li>
+            <li><time>3:12</time>4 rules for better results</li>
+            <li><time>3:36</time>The big idea + free guide</li>
+          </ol>
+          <div class="latest-ctas">
+            <a class="btn btn-lime magnetic" data-href="video" href="#" target="_blank" rel="noopener">Watch on YouTube</a>
+            <a class="btn btn-ghost magnetic" href="claude-motion-graphics-3-styles-guide.pdf" download>Download the guide (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== guides ===== -->
+    <section class="section" id="guides">
+      <div class="sec-head">
+        <p class="eyebrow">02 · Free PDF guides</p>
+        <h2 class="scramble" data-text="FREE GUIDES">FREE GUIDES</h2>
+        <p class="sec-sub">No sign-up, no email wall. Read them in your browser or download the PDF.</p>
+      </div>
+      <div class="guides">
+        <article class="guide tilt">
+          <div class="guide-cover"><img src="guide-claude-01.jpg" alt="Cover of the Claude motion graphics guide" loading="lazy"><span class="badge">NEW</span></div>
+          <div class="guide-body">
+            <p class="tag">10 pages · November 2026</p>
+            <h3>3 Motion Graphics Styles with Claude</h3>
+            <p>The 5-minute setup, the character spec, the full briefs for 8-bit, 3D cartoon and hand-drawn styles, 9 copy-paste prompts and the 4 rules.</p>
+            <ul class="chips"><li>Claude Code</li><li>Remotion</li><li>9 prompts</li></ul>
+            <div class="guide-ctas">
+              <a class="btn btn-lime magnetic" href="claude-motion-graphics-3-styles-guide.pdf" download>Download PDF</a>
+              <a class="btn btn-ghost" href="claude-motion-graphics-3-styles-guide.pdf" target="_blank" rel="noopener">Read online</a>
+            </div>
+          </div>
+        </article>
+        <article class="guide tilt">
+          <div class="guide-cover"><img src="guide-ai-tools-01.jpg" alt="Cover of the 5 free AI video tools guide" loading="lazy"></div>
+          <div class="guide-body">
+            <p class="tag">9 pages · October 2026</p>
+            <h3>5 Free AI Video Tools</h3>
+            <p>PAVO AI, DIGEN, AI Free Video, ModelScope and Google Vids: what each is best at, the exact settings, credit-saving tips and a prompt guide.</p>
+            <ul class="chips"><li>Text-to-video</li><li>Free credits</li><li>Prompt formula</li></ul>
+            <div class="guide-ctas">
+              <a class="btn btn-lime magnetic" href="5-free-ai-video-tools-guide.pdf" download>Download PDF</a>
+              <a class="btn btn-ghost" href="5-free-ai-video-tools-guide.pdf" target="_blank" rel="noopener">Read online</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== prompt lab ===== -->
+    <section class="section" id="prompts">
+      <div class="sec-head">
+        <p class="eyebrow">03 · Prompt lab</p>
+        <h2 class="scramble" data-text="WHAT CLAUDE MADE">WHAT CLAUDE MADE</h2>
+        <p class="sec-sub">Every clip below was made by Claude writing Remotion code, from the prompt next to it. Paste the character spec first, then a prompt.</p>
+      </div>
+
+      <div class="spec">
+        <img src="mascot.png" alt="The Pixel Lessons mascot: an orange spark head in a lime hoodie" loading="lazy" width="160">
+        <div class="spec-body">
+          <p class="tag">Paste into every brief</p>
+          <h3>The character spec</h3>
+          <p class="prompt-text" id="char-spec"></p>
+          <button class="copy" data-copy="#char-spec">Copy spec</button>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Filter by style">
+        <button role="tab" aria-selected="true" data-filter="all">All <sup>9</sup></button>
+        <button role="tab" aria-selected="false" data-filter="pixel">8-bit pixel <sup>3</sup></button>
+        <button role="tab" aria-selected="false" data-filter="3d">3D cartoon <sup>3</sup></button>
+        <button role="tab" aria-selected="false" data-filter="doodle">Hand-drawn <sup>3</sup></button>
+        <span class="tab-ink" aria-hidden="true"></span>
+      </div>
+      <label class="search"><span class="sr">Search prompts</span><input type="search" id="q" placeholder="Search prompts… try “jump”, “neon”, “chalk”"></label>
+      <div class="clips" id="clips"></div>
+      <p class="empty" hidden>No prompts match that search.</p>
+    </section>
+
+    <!-- ===== full briefs ===== -->
+    <section class="section" id="briefs">
+      <div class="sec-head">
+        <p class="eyebrow">04 · The full briefs</p>
+        <h2 class="scramble" data-text="THE FULL BRIEFS">THE FULL BRIEFS</h2>
+        <p class="sec-sub">The long version of each style prompt, exactly as I pasted it into Claude Code.</p>
+      </div>
+      <div class="briefs" id="briefs-list"></div>
+    </section>
+
+    <!-- ===== prompt builder ===== -->
+    <section class="section" id="builder">
+      <div class="sec-head">
+        <p class="eyebrow">05 · Prompt builder</p>
+        <h2 class="scramble" data-text="BUILD A PROMPT">BUILD A PROMPT</h2>
+        <p class="sec-sub">The formula from the free AI video tools guide. Pick a few words in each row and copy a ready-to-use text-to-video prompt.</p>
+      </div>
+      <div class="builder">
+        <div class="rows" id="rows"></div>
+        <div class="output">
+          <p class="tag">Your prompt</p>
+          <p class="prompt-text big" id="built" aria-live="polite"></p>
+          <div class="out-ctas">
+            <button class="copy" data-copy="#built">Copy prompt</button>
+            <button class="btn btn-ghost small" id="shuffle">🎲 Surprise me</button>
+          </div>
+          <div class="formula" aria-hidden="true"><span>SUBJECT</span>+<span>ACTION</span>+<span>SETTING</span>+<span>CAMERA</span>+<span>LIGHT</span>+<span>STYLE</span>+<span>SOUND</span></div>
+        </div>
+      </div>
+      <h3 class="sub-h">Prompts from the 5 free AI video tools video</h3>
+      <div class="tool-prompts" id="tool-prompts"></div>
+    </section>
+
+    <!-- ===== title cards ===== -->
+    <section class="section" id="titles">
+      <div class="sec-head">
+        <p class="eyebrow">06 · Title cards</p>
+        <h2 class="scramble" data-text="TITLE CARDS">TITLE CARDS</h2>
+        <p class="sec-sub">The chapter stingers from the Claude + Remotion video. Hover or tap to play.</p>
+      </div>
+      <p class="reel-hint">Scroll for all 5 <b>→</b></p>
+      <div class="reel-wrap"><div class="reel" id="reel"></div></div>
+    </section>
+
+    <!-- ===== setup + rules ===== -->
+    <section class="section" id="setup">
+      <div class="two">
+        <div>
+          <p class="eyebrow">07 · Setup</p>
+          <h2 class="scramble" data-text="5 MINUTES, ONCE">5 MINUTES, ONCE</h2>
+          <ol class="steps">
+            <li><b>Install Node.js</b><span>Download the LTS version from nodejs.org.</span></li>
+            <li><b>Open Claude Code</b><span>Claude desktop app → switch to Code.</span></li>
+            <li><b>Add the Remotion skills</b><span>Customize › Plugins › Discover › search “Remotion” › Install.</span></li>
+            <li><b>Create the project</b><span>Paste the prompt below. Claude runs the commands for you.</span></li>
+          </ol>
+          <div class="codebox">
+            <p id="setup-prompt">Create a new Remotion project called claude-styles in this folder and start Remotion Studio.</p>
+            <button class="copy" data-copy="#setup-prompt">Copy</button>
+          </div>
+          <div class="terminal" aria-label="Commands Claude runs">
+            <div class="term-bar"><i></i><i></i><i></i><span>Claude Code</span></div>
+            <pre id="term"></pre>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">08 · Rules</p>
+          <h2 class="scramble" data-text="4 RULES">4 RULES</h2>
+          <div class="rules">
+            <details open><summary><span>01</span>Describe the style with real words</summary><p>Colors, font, lighting, how things move. “Make it look cool” gets you nothing.</p></details>
+            <details><summary><span>02</span>Name the font, the size and the frame rate</summary><p>“1080×1920, 30 fps, 6 seconds. Use the Pixelta font from the public folder.”</p></details>
+            <details><summary><span>03</span>One change per message</summary><p>Ask for five fixes at once and something else breaks. “Make the coin lime.” Check it. Then the next fix.</p></details>
+            <details><summary><span>04</span>Keep clips short</summary><p>Around 4 to 8 seconds, with the same entry and exit, so they cut together in your editor.</p></details>
+          </div>
+          <blockquote class="big-idea">Claude only animates what you describe. The script, the style and the taste are still yours.<cite>Test it, then trust it.</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== subscribe ===== -->
+    <section class="cta-band">
+      <img class="cta-mascot" src="mascot.png" alt="" loading="lazy">
+      <div>
+        <h2 class="scramble" data-text="NEW TOOLS EVERY WEEK">NEW TOOLS EVERY WEEK</h2>
+        <p>Subscribe on YouTube and tell me in the comments which tool or style I should test next.</p>
+      </div>
+      <a class="btn btn-ink magnetic" data-href="channel" href="#" target="_blank" rel="noopener">Subscribe on YouTube</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="brand"><img src="avatar.png" alt="" width="32" height="32"><span>PIXEL<b>LESSONS</b></span></div>
+    <p>Free AI tools, tested so you don't have to. Free limits and features change often; everything here was tested at the time of each video.</p>
+    <p class="small">All clips on this page were made with Claude + Remotion. Original characters and assets only.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
