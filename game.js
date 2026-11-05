@@ -203,7 +203,6 @@
     rect(x - 2, y - 4, 1, 1, C.white); rect(x + 1, y - 4, 1, 1, C.white); rect(x - 2, y - 7, 1, 2, C.black); rect(x + 2, y - 7, 1, 2, C.black);
   }
   function block(x, y, hit) { rect(x - 4, y - 4, 9, 9, C.black); rect(x - 3, y - 3, 7, 7, hit ? C.g3 : C.lime); if (!hit) { rect(x - 3, y - 3, 7, 1, C.lime2); rect(x - 1, y - 1, 3, 3, C.ink); rect(x, y - 2, 1, 1, C.ink); } }
-  function heart(x, y, on) { const c = on ? C.coral : C.g3; [[1, 0], [2, 0], [4, 0], [5, 0], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2], [6, 2], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [2, 4], [3, 4], [4, 4], [3, 5]].forEach(([dx, dy]) => rect(x + dx, y + dy, 1, 1, c)); }
 
   // ---- loop ----
   let last = performance.now(), running = true, shake = 0;
@@ -241,6 +240,23 @@
     const w = str.length * 4 * sc - sc; let x = Math.round(cx - w / 2);
     for (const ch of str) { const g = FONT[ch] || FONT[" "]; for (let i = 0; i < 15; i++) if (g[i] === "1") rect(x + (i % 3) * sc, y + Math.floor(i / 3) * sc, sc, sc, col); x += 4 * sc; }
   }
+  // small game-over card, drawn at screen resolution (finer than the game's pixel grid)
+  function ptextHi(str, cx, y, px, col) {
+    const w = str.length * 4 * px - px; let x = Math.round(cx - w / 2);
+    ctx.fillStyle = col;
+    for (const ch of str) { const g = FONT[ch] || FONT[" "]; for (let i = 0; i < 15; i++) if (g[i] === "1") ctx.fillRect(x + (i % 3) * px, y + Math.floor(i / 3) * px, px, px); x += 4 * px; }
+  }
+  function gameOverCard() {
+    const u = Math.max(2, Math.round(2 * dpr)), big = u + Math.round(dpr);
+    const cx = Math.round((W > 160 ? W * 0.7 : W / 2) * PS * dpr), cy = Math.round((GROUND - 30) * PS * dpr);
+    const bw = 17 * 4 * u + 14 * u, bh = 5 * big + 10 * u + 26 * u;
+    ctx.fillStyle = C.lime; ctx.fillRect(cx - bw / 2 - u, cy - u, bw + 2 * u, bh + 2 * u);
+    ctx.fillStyle = C.ink; ctx.fillRect(cx - bw / 2, cy, bw, bh);
+    let y = cy + 7 * u;
+    ptextHi("GAME OVER", cx, y, big, C.coral); y += 5 * big + 7 * u;
+    ptextHi("SCORE " + String(S.score).padStart(6, "0"), cx, y, u, C.white); y += 5 * u + 6 * u;
+    if (Math.floor(S.t * 2) % 2) ptextHi("TAP TO RETRY", cx, y, u, C.lime);
+  }
   function draw() {
     rect(0, 0, W, H, C.ink);
     for (let i = 0; i < 90; i++) { const sx = ((rnd(i, 3) * W * 1.5 - S.x * 0.05) % W + W) % W, sy = rnd(i, 4) * (GROUND - 30); if (rnd(i + Math.floor(S.t * 2), 5) > 0.15) rect(sx, sy, 1, 1, i % 9 === 0 ? C.lime : i % 7 === 0 ? C.mint : "#3b3b44"); }
@@ -257,19 +273,10 @@
     for (const p of S.parts) rect(p.x, p.y, 1, 1, p.c);
     const over = S.mode === "over";
     mascot(heroX(), GROUND - Math.round(over ? S.deadY : S.y), fr, S.air, S.hurt, over);
-    // lives above the mascot while playing
-    if (S.mode === "play") for (let i = 0; i < MAX_LIVES; i++) heart(heroX() - 12 + i * 9, GROUND - Math.round(S.y) - 36, i < S.lives);
-    if (over && S.t - S.overT > 0.5) {
-      const sc = 1, ts = 1, cx = Math.round(W > 160 ? W * 0.7 : W / 2), cy = Math.round(W > 160 ? GROUND - 48 : H * 0.42);
-      const bw = 50 + 8, y1 = cy + 6, y2 = y1 + 5 * ts + 6, y3 = y2 + 5 * sc + 5, bh = y3 + 5 * sc + 6 - cy;
-      rect(cx - bw / 2 - 1, cy - 1, bw + 2, bh + 2, C.lime); rect(cx - bw / 2, cy, bw, bh, C.ink);
-      ptext("GAME OVER", cx, y1, ts, C.coral);
-      ptext("SCORE " + String(S.score).padStart(6, "0"), cx, y2, sc, C.white);
-      if (Math.floor(S.t * 2) % 2) ptext("TAP TO RETRY", cx, y3, sc, C.lime);
-    }
     ctx.imageSmoothingEnabled = false;
     const sh = shake > 0 ? Math.round((Math.random() - 0.5) * 6 * dpr) : 0;
     ctx.drawImage(buf, sh, sh ? Math.round((Math.random() - 0.5) * 6 * dpr) : 0, W * PS * dpr, H * PS * dpr);
+    if (over && S.t - S.overT > 0.5) gameOverCard();
   }
   function loop(now) {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
