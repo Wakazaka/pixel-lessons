@@ -81,6 +81,12 @@ html:not(.has-cursor) .cursor { display: none; }
 .hud { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 10px 16px; border-radius: 12px; background: rgba(10,10,11,.7); border: 1px solid var(--line); font-family: Pixelta; font-size: 22px; letter-spacing: 1px; color: var(--soft); }
 .hud b { color: var(--lime); font-weight: 400; }
 .coin-ico { width: 10px; height: 14px; background: var(--lime); box-shadow: 0 0 0 2px #000; }
+.lives { display: inline-flex; gap: 5px; }
+.lives i { width: 14px; height: 13px; background: var(--g3); clip-path: polygon(14% 0, 43% 0, 50% 15%, 57% 0, 86% 0, 100% 15%, 100% 46%, 50% 100%, 0 46%, 0 15%); transition: background .3s, transform .3s var(--back); }
+.lives i.on { background: var(--coral); }
+.mute { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: var(--g2); color: var(--lime); border: 1px solid var(--line); transition: background .2s, color .2s; }
+.mute:hover { background: var(--lime); color: var(--ink); }
+.mute .x { display: none; } .mute.off .x { display: block; } .mute.off .wave { display: none; } .mute.off { color: var(--steel); }
 .hint { font-family: PJS; font-size: 12px; color: var(--steel); letter-spacing: 0; }
 kbd { font: 700 11px PJS; padding: 3px 7px; border-radius: 6px; background: var(--g3); border-bottom: 2px solid #000; color: #fff; }
 .scroll-cue { position: absolute; left: 50%; bottom: 26px; width: 30px; height: 48px; margin-left: -15px; border: 2px solid var(--steel); border-radius: 20px; }

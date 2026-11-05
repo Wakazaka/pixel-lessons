@@ -2,8 +2,8 @@
 //  EDIT THESE TWO LINKS: your channel and the latest video.
 // ============================================================
 window.SITE = {
-  channelUrl: "https://www.youtube.com/@YOUR-CHANNEL?sub_confirmation=1",
-  latestVideoUrl: "https://www.youtube.com/@YOUR-CHANNEL",
+  channelUrl: "https://www.youtube.com/@Pixel_lessons?sub_confirmation=1",
+  latestVideoUrl: "https://www.youtube.com/@Pixel_lessons/videos",
 };
 
 window.CHAR_SPEC = "An original mascot: an orange 8-ray spark head (#D97757) with dot eyes and a smile, a lime #CCFF00 hoodie, dark legs, about 336 px tall. First frame: its centre on the left edge at the top of a jump, feet at y 1032. Last frame: its centre on the right edge at the top of a jump, same height. Floor line at y 1416, moving right at 650 px/s, 0.3 s from take-off to the top. 1080×1920, 30 fps.";
