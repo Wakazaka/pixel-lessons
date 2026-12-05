@@ -19,12 +19,14 @@ latestVideoUrl: "https://www.youtube.com/watch?v=...",
 4. After a minute your site is live at `https://YOUR-USERNAME.github.io/pixel-lessons/`.
 
 The PDF links for your video descriptions are then:
+- `https://YOUR-USERNAME.github.io/pixel-lessons/claude-documentary-skill-guide.pdf`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/claude-cinematic-animations-guide.pdf`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/claude-motion-graphics-3-styles-guide.pdf`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/5-free-ai-video-tools-guide.pdf`
 
 ## Free skills
 The skill zips sit next to `index.html`, so their links are:
+- `https://YOUR-USERNAME.github.io/pixel-lessons/documentary.zip`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/cinematic.zip`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/animation.zip`
 

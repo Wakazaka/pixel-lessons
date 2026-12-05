@@ -317,3 +317,8 @@ mark { background: var(--lime); color: var(--ink); border-radius: 4px; padding: 
 .skills-note { margin-top: 14px; color: var(--steel); font-size: 13px; }
 @media (max-width: 1080px) { .films { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 860px) { .films, .skills { grid-template-columns: 1fr; } }
+
+/* ---------- featured full-width cards (AI documentary) ---------- */
+.film-wide, .skill-wide { grid-column: 1 / -1; }
+.film-wide video { aspect-ratio: 16 / 9; }
+.skill-wide .guide-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
