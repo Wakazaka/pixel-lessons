@@ -26,6 +26,7 @@ The PDF links for your video descriptions are then:
 
 ## Free skills
 The skill zips sit next to `index.html`, so their links are:
+- `https://YOUR-USERNAME.github.io/pixel-lessons/claude-7-styles-skill-pack.zip`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/documentary.zip`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/cinematic.zip`
 - `https://YOUR-USERNAME.github.io/pixel-lessons/animation.zip`
