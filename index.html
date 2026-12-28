@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#0A0A0B">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="Pixelta.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -113,7 +113,7 @@
           </ol>
           <div class="latest-ctas">
             <a class="btn btn-lime magnetic" data-href="video" href="https://www.youtube.com/watch?v=mR0RPUY6mXg" target="_blank" rel="noopener">Watch on YouTube</a>
-            <a class="btn btn-ghost magnetic" href="#skills">Skill Pack</a>
+            <a class="btn btn-ghost magnetic" href="#skills">Get the Skill Pack</a>
             <a class="btn btn-ghost magnetic" href="words.html">Graphics Vocabulary</a>
           </div>
         </div>
@@ -203,27 +203,30 @@
       </div>
       <div class="skills">
         <article class="skill skill-wide">
-          <p class="tag">Skill Pack · from the latest video</p>
+          <p class="tag">Skill Pack · from the latest video · free to download</p>
           <h3>14 animation styles</h3>
           <p>One free Claude skill for each of the 14 styles, plus a director skill that mixes them in one film. You give a topic. The skill researches it, plans every shot with you, and shows you test pictures before it renders the film. Your story, in that style.</p>
-          <p class="want">Want it? Comment <b>"I want it"</b> on the YouTube video, and I'll send you the link.</p>
-          <div class="guide-ctas"><a class="btn btn-lime magnetic" data-href="video" href="https://www.youtube.com/watch?v=mR0RPUY6mXg" target="_blank" rel="noopener">Comment "I want it" on YouTube</a><a class="btn btn-ghost magnetic" href="words.html">Learn the words first</a></div>
+          <div class="guide-ctas"><button class="btn btn-lime magnetic" id="get-pack" type="button">Download all 15 skills · 14 MB</button><a class="btn btn-ghost magnetic" href="#report">Report a problem</a><a class="btn btn-ghost magnetic" href="words.html">Learn the words first</a></div>
+          <p class="pack-msg" id="pack-msg" role="status" aria-live="polite"></p>
+          <div class="want want-row"><p>These skills are free. If they help you, <b>subscribe</b> so I can make more.</p><a class="btn btn-lime small" data-href="channel" href="#" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+          <p class="pack-need"><b>This is the first version.</b> You need Claude Code, a free C++ compiler and ffmpeg. The skill checks your computer and gives you the exact line to install them. Start with a print style or the X-ray, because they render fast. The realistic styles can take a night.</p>
+          <p class="pack-need">Or take only the styles you like:</p>
           <ul class="style-grid">
-            <li><img src="style-editorial-halftone.jpg" alt="Editorial halftone, a picture from the video" loading="lazy" width="480" height="270"><b>Editorial halftone</b><span>Newspaper dots, one dark ink, one colour</span></li>
-            <li><img src="style-risograph-print.jpg" alt="Risograph, a picture from the video" loading="lazy" width="480" height="270"><b>Risograph</b><span>Two spot inks that mix where they meet</span></li>
-            <li><img src="style-stencil-print.jpg" alt="Stencil print, a picture from the video" loading="lazy" width="480" height="270"><b>Stencil print</b><span>Cut shapes where the gaps draw the picture</span></li>
-            <li><img src="style-dada-collage.jpg" alt="Dada collage, a picture from the video" loading="lazy" width="480" height="270"><b>Dada collage</b><span>Cut paper, old photos and torn letters</span></li>
-            <li><img src="style-war-documentary.jpg" alt="War documentary, a picture from the video" loading="lazy" width="480" height="270"><b>War documentary</b><span>Table-top models, one lamp, a calm narrator</span></li>
-            <li><img src="style-tilt-shift-miniature.jpg" alt="Tilt shift, a picture from the video" loading="lazy" width="480" height="270"><b>Tilt shift</b><span>A whole place filmed like a tiny model</span></li>
-            <li><img src="style-surreal-scene.jpg" alt="Surreal, a picture from the video" loading="lazy" width="480" height="270"><b>Surreal</b><span>One impossible thing in a real, quiet place</span></li>
-            <li><img src="style-spectral-radiography.jpg" alt="Spectral radiography, a picture from the video" loading="lazy" width="480" height="270"><b>Spectral radiography</b><span>A colour X-ray that shows what is inside</span></li>
-            <li><img src="style-interference-stain.jpg" alt="Interference stain, a picture from the video" loading="lazy" width="480" height="270"><b>Interference stain</b><span>Tiny life under a microscope, in two dyes</span></li>
-            <li><img src="style-creature-closeup.jpg" alt="Creature close-up, a picture from the video" loading="lazy" width="480" height="270"><b>Creature close-up</b><span>Eyes, scales and wet skin, very near</span></li>
-            <li><img src="style-film-noir.jpg" alt="Film noir, a picture from the video" loading="lazy" width="480" height="270"><b>Film noir</b><span>Black and white, hard light, wet streets</span></li>
-            <li><img src="style-light-and-glass.jpg" alt="Light and glass, a picture from the video" loading="lazy" width="480" height="270"><b>Light and glass</b><span>Slow motion, and glass that bends light</span></li>
-            <li><img src="style-cozy-game-world.jpg" alt="Cozy game world, a picture from the video" loading="lazy" width="480" height="270"><b>Cozy game world</b><span>A warm three.js place you can walk through</span></li>
-            <li><img src="style-fpv-drone-flight.jpg" alt="FPV drone flight, a picture from the video" loading="lazy" width="480" height="270"><b>FPV drone flight</b><span>One long flight with no cut</span></li>
-            <li class="ico-tile"><span class="ico-box"><svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="38" width="68" height="44" rx="8" fill="#2A2A30"/><path d="M14 38h68v12H14z" fill="#CCFF00"/><g class="clap"><path d="M14 36 78 20l3 11-64 16z" fill="#F2F0E8"/><path d="m24 33 11 8 11-3-11-8zM48 27l11 8 11-3-11-8z" fill="#141417"/></g><rect x="24" y="58" width="14" height="14" rx="3" fill="#D97757"/><rect x="42" y="58" width="14" height="14" rx="3" fill="#3DFFB4"/><rect x="60" y="58" width="14" height="14" rx="3" fill="#CCFF00"/></svg></span><b>+ The director</b><span>One film, several styles. It picks a style for each part</span></li>
+            <li><a href="editorial-halftone.zip" download><img src="style-editorial-halftone.jpg" alt="Editorial halftone, a picture from the video" loading="lazy" width="480" height="270"><b>Editorial halftone</b><span>Newspaper dots, one dark ink, one colour</span><em>Download ↓ 570 KB</em></a></li>
+            <li><a href="risograph-print.zip" download><img src="style-risograph-print.jpg" alt="Risograph, a picture from the video" loading="lazy" width="480" height="270"><b>Risograph</b><span>Two spot inks that mix where they meet</span><em>Download ↓ 582 KB</em></a></li>
+            <li><a href="stencil-print.zip" download><img src="style-stencil-print.jpg" alt="Stencil print, a picture from the video" loading="lazy" width="480" height="270"><b>Stencil print</b><span>Cut shapes where the gaps draw the picture</span><em>Download ↓ 503 KB</em></a></li>
+            <li><a href="dada-collage.zip" download><img src="style-dada-collage.jpg" alt="Dada collage, a picture from the video" loading="lazy" width="480" height="270"><b>Dada collage</b><span>Cut paper, old photos and torn letters</span><em>Download ↓ 1.1 MB</em></a></li>
+            <li><a href="war-documentary.zip" download><img src="style-war-documentary.jpg" alt="War documentary, a picture from the video" loading="lazy" width="480" height="270"><b>War documentary</b><span>Table-top models, one lamp, a calm narrator</span><em>Download ↓ 678 KB</em></a></li>
+            <li><a href="tilt-shift-miniature.zip" download><img src="style-tilt-shift-miniature.jpg" alt="Tilt shift, a picture from the video" loading="lazy" width="480" height="270"><b>Tilt shift</b><span>A whole place filmed like a tiny model</span><em>Download ↓ 680 KB</em></a></li>
+            <li><a href="surreal-scene.zip" download><img src="style-surreal-scene.jpg" alt="Surreal, a picture from the video" loading="lazy" width="480" height="270"><b>Surreal</b><span>One impossible thing in a real, quiet place</span><em>Download ↓ 667 KB</em></a></li>
+            <li><a href="spectral-radiography.zip" download><img src="style-spectral-radiography.jpg" alt="Spectral radiography, a picture from the video" loading="lazy" width="480" height="270"><b>Spectral radiography</b><span>A colour X-ray that shows what is inside</span><em>Download ↓ 2.8 MB</em></a></li>
+            <li><a href="interference-stain.zip" download><img src="style-interference-stain.jpg" alt="Interference stain, a picture from the video" loading="lazy" width="480" height="270"><b>Interference stain</b><span>Tiny life under a microscope, in two dyes</span><em>Download ↓ 545 KB</em></a></li>
+            <li><a href="creature-closeup.zip" download><img src="style-creature-closeup.jpg" alt="Creature close-up, a picture from the video" loading="lazy" width="480" height="270"><b>Creature close-up</b><span>Eyes, scales and wet skin, very near</span><em>Download ↓ 674 KB</em></a></li>
+            <li><a href="film-noir.zip" download><img src="style-film-noir.jpg" alt="Film noir, a picture from the video" loading="lazy" width="480" height="270"><b>Film noir</b><span>Black and white, hard light, wet streets</span><em>Download ↓ 1.9 MB</em></a></li>
+            <li><a href="light-and-glass.zip" download><img src="style-light-and-glass.jpg" alt="Light and glass, a picture from the video" loading="lazy" width="480" height="270"><b>Light and glass</b><span>Slow motion, and glass that bends light</span><em>Download ↓ 1.9 MB</em></a></li>
+            <li><a href="cozy-game-world.zip" download><img src="style-cozy-game-world.jpg" alt="Cozy game world, a picture from the video" loading="lazy" width="480" height="270"><b>Cozy game world</b><span>A warm three.js place you can walk through</span><em>Download ↓ 521 KB</em></a></li>
+            <li><a href="fpv-drone-flight.zip" download><img src="style-fpv-drone-flight.jpg" alt="FPV drone flight, a picture from the video" loading="lazy" width="480" height="270"><b>FPV drone flight</b><span>One long flight with no cut</span><em>Download ↓ 670 KB</em></a></li>
+            <li class="ico-tile"><a href="style-director.zip" download><span class="ico-box"><svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="38" width="68" height="44" rx="8" fill="#2A2A30"/><path d="M14 38h68v12H14z" fill="#CCFF00"/><g class="clap"><path d="M14 36 78 20l3 11-64 16z" fill="#F2F0E8"/><path d="m24 33 11 8 11-3-11-8zM48 27l11 8 11-3-11-8z" fill="#141417"/></g><rect x="24" y="58" width="14" height="14" rx="3" fill="#D97757"/><rect x="42" y="58" width="14" height="14" rx="3" fill="#3DFFB4"/><rect x="60" y="58" width="14" height="14" rx="3" fill="#CCFF00"/></svg></span><b>+ The director</b><span>One film, several styles. It picks a style for each part</span><em>Download ↓ 21 KB</em></a></li>
             <li class="ico-tile"><span class="ico-box"><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M16 20h64a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H46L30 84V70H16a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z" fill="#CCFF00"/><path class="plus" d="M43 31h10v9h9v10h-9v9H43v-9h-9V40h9z" fill="#141417"/></svg></span><b>Style 15?</b><span>Tell me in the comments which style I should build next</span></li>
           </ul>
         </article>
@@ -256,14 +259,26 @@
           <div class="guide-ctas"><a class="btn btn-lime magnetic" href="animation.zip" download>Download animation.zip</a></div>
         </article>
       </div>
+      <div class="report" id="report">
+        <div>
+          <p class="tag">Help me make version 2</p>
+          <h3>Something broke? Tell me.</h3>
+          <p>The Skill Pack is new, and every computer is different. If a step fails, let Claude write a short report and send it to me. One report can fix it for everyone.</p>
+          <p>No problem, only an idea? Send that too.</p>
+        </div>
+        <ol class="steps">
+          <li><b>Copy this and paste it into Claude</b><div class="codebox"><p id="report-prompt">Write a problem report for the Pixel Lessons skill I just used: skill name and version, my system, the step that failed, the last lines of the error, and what you tried. Keep it under 900 characters. Leave out my name, my folders and my story.</p><button class="copy" data-copy="#report-prompt">Copy</button></div></li>
+          <li><b>Send me the report</b><span>Paste it as a comment under the video. For a long error text, GitHub works better. It needs a free account, and the report is public there too.</span><div class="guide-ctas"><a class="btn btn-lime small" data-href="video" data-report="youtube" href="https://www.youtube.com/watch?v=mR0RPUY6mXg" target="_blank" rel="noopener">Comment on YouTube</a><a class="btn btn-ghost small" data-report="github" href="https://github.com/Wakazaka/pixel-lessons/issues/new?title=Problem%20with%20%2F&amp;body=Paste%20the%20problem%20report%20from%20Claude%20here.%0A%0AThis%20page%20is%20public%2C%20so%20please%20leave%20out%20names%2C%20e-mail%20addresses%20and%20folder%20paths.%0A%0A" target="_blank" rel="noopener">Report on GitHub</a></div></li>
+        </ol>
+      </div>
       <div class="two skills-how">
         <div>
           <h3 class="sub-h">Install in 5 minutes</h3>
           <ol class="steps">
             <li><b>Open Claude Code</b><span>Claude desktop app (claude.ai/download) → click the Code icon.</span></li>
             <li><b>Pick a folder</b><span>Under the prompt box, pick a folder for your films. Open, then Trust workspace.</span></li>
-            <li><b>Upload the skills</b><span>Customize › Skills › Upload, then pick each zip. Keep them zipped. For the skill pack, unzip it once and upload each .skill file inside.</span></li>
-            <li><b>Type the skill name</b><span>/style-studio, /ai-documentary, /cinematic or /animation. The first run installs a few tools. If Node.js or ffmpeg is missing, it gives you the exact line to paste.</span></li>
+            <li><b>Upload the skills</b><span>Customize › Skills › Upload, then pick each zip. Keep them zipped. A skill pack you unzip once, then upload the files that are inside.</span></li>
+            <li><b>Type the skill name</b><span>For example /editorial-halftone, /style-director, /style-studio or /cinematic, and then your topic. If a tool is missing on your computer, the skill gives you the exact line to paste.</span></li>
           </ol>
         </div>
         <div>
@@ -471,10 +486,19 @@
     <p class="small">All films and clips on this page were made with Claude. Original characters and assets only. Visits are counted without cookies or personal data.</p>
   </footer>
 
+  <dialog class="thanks" id="thanks" aria-labelledby="thanks-h">
+    <button class="w-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></button>
+    <img src="mascot.png" alt="" width="120">
+    <h2 id="thanks-h">Thank you!</h2>
+    <p>Your download has started. In Claude, open Customize, then Skills, then Upload.</p>
+    <p>The skills are free. If they help you, subscribe so I can make more.</p>
+    <div class="guide-ctas"><a class="btn btn-lime" data-href="channel" href="#" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="btn btn-ghost" href="#report">Report a problem</a></div>
+  </dialog>
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="data.js"></script>
-  <script src="stats.js"></script>
+  <script src="data.js?v=2"></script>
+  <script src="stats.js?v=2"></script>
   <script src="game.js"></script>
   <script src="main.js"></script>
+  <script src="pack.js"></script>
 </body>
 </html>

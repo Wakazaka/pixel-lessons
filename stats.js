@@ -9,10 +9,12 @@
   const file = (u) => u.split(/[?#]/)[0].split("/").pop();
 
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("a, button"); if (!b) return; const href = b.getAttribute("href") || "", text = b.textContent.trim();
+    const b = e.target.closest("a, button"); if (!b) return; const href = b.getAttribute("href") || "";
     if (b.classList.contains("copy") && !b.classList.contains("w-link")) { const card = b.closest(".w-card, dialog"), name = card && card.querySelector("h2, h3"); return send("copy-" + (name ? "word: " + name.textContent.trim() : "prompt: " + (b.dataset.copy || (b.closest("article") || document.body).querySelector("h3")?.textContent.trim() || "other").replace(/^#/, "")), "Copied a prompt"); }
+    if (href.startsWith("blob:")) return;
     if (b.hasAttribute("download") || /\.(zip|pdf)$/i.test(file(href))) return send((b.hasAttribute("download") ? "download: " : "read: ") + file(href), "Opened a file");
-    if (/I want it/i.test(text)) return send("click: I want it", "Skill pack button");
+    if (b.id === "get-pack") return send("download: 14-styles-skill-pack.zip", "Opened a file");
+    if (b.dataset.report) return send("report: " + b.dataset.report, "Report a problem");
     if (b.dataset.href === "video") return send("click: watch video", "To YouTube, video");
     if (b.dataset.href === "channel") return send("click: subscribe", "To YouTube, channel");
   }, true);
