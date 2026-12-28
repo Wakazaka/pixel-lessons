@@ -1,0 +1,132 @@
+CREDITS FOR THE PICTURES: GRAPHICS VOCABULARY, LIGHT AND ATMOSPHERE
+
+All 25 words in this category have pictures made in Blender (Cycles): 50
+pictures. Nearly everything in them is our own model, built from code for this
+page: the camera, the toy robot, the armchair and the room, the red wall room,
+the still lifes, the soup and its steam, the cactus, the watering can, the
+plant pots, the chair and hat, the courtyard, the barn, the lake house and the
+boats, the harbour, the bicycle and the tree, the forest, the valley, the
+coast and the night beach. All surfaces (marble, wood, leather, stone,
+plaster, clay, straw, water) are our own too.
+
+Two free models were used:
+
+1. Marble Bust 01 by Rico Cilliers, Poly Haven, licence CC0 (public domain)
+   https://polyhaven.com/a/marble_bust_01
+   Used in: Key light, Coloured gel. Shape only, with our own marble.
+
+2. Horse Statue 01 by Rico Cilliers, Poly Haven, licence CC0 (public domain)
+   https://polyhaven.com/a/horse_statue_01
+   Used in: Fill light. Shape only, with our own glaze and wood.
+
+CC0 means that no credit is required; this list is here to be open about it.
+
+No other downloaded models, textures or sky pictures were used in this category.
+
+----------------------------------------------------------------------
+
+CREDITS: CAMERA AND LENS, MOTION AND SIMULATION, CHARACTERS
+
+Drawings (25 SVG files): all our own, drawn with our own code for this page.
+The fox, the owl, the bear, the lighthouse and all other figures are our own
+designs. No fonts, icons or clip art from other people.
+
+Pictures (19 pairs): made in Blender (Cycles) from our own code: the gardener,
+the fisherman and the magician, the furry cub, the beach, the village and its train, the
+glasshouse, the road, the dunes and the balloon, the ladybird, the jelly, the
+milk splash and the toy blocks. The harbour, the valley, the courtyard and the
+tin robot come from our own scene library of the category Light and atmosphere.
+
+No downloaded models, textures or sky pictures were used in these three
+categories.
+
+The seven older words (Depth of field, Dutch angle, Motion blur, Tracking shot,
+Cloth simulation, Secondary action, Walk cycle) still show our own 3D game world.
+
+----------------------------------------------------------------------
+
+CREDITS (fx): categories 3 Effects and stylization, 4 Compositing and image
+finishing, 5 Rendering and sampling, 13 Print and ink
+
+All new pictures are our own: 3D scenes modelled from code and rendered in
+Blender (Cycles; one "No rays" picture in EEVEE), then finished with our own
+code (Python, OpenCV, C). The filters are real, not painted imitations: real
+colour separations and dot screens, Floyd-Steinberg dithering, an anisotropic
+Kuwahara filter, brush-stroke painting, line engraving, ink creeping along
+paper fibres, a triangle rasterizer, a cloud ray marcher, a distance-field
+renderer and the Open Image Denoise denoiser.
+The bee card, the leaf drawing, the bamboo, the pears print, the fireworks and
+the eight SVG drawings are our own and made in code for this page.
+
+Free material that was used (all CC0, public domain, no credit required):
+
+1. Marble Bust 01 by Rico Cilliers, Poly Haven, CC0
+   https://polyhaven.com/a/marble_bust_01
+   Shape only. Used in: Engraving lines.
+2. Horse Statue 01 by Rico Cilliers, Poly Haven, CC0
+   https://polyhaven.com/a/horse_statue_01
+   Shape only. Used in: Double exposure.
+3. "Studio" light that ships with Blender, by Greg Zaal, Poly Haven, CC0
+   (probably https://polyhaven.com/a/studio_small_01)
+   Only as reflections in the metal. Used in: Sharpening.
+
+Nothing was downloaded for these pictures. The pictures of the five older words
+(Bloom, Particle system, Colour grading, Caustics, Environment mapping) are
+unchanged and show our own 3D game world.
+
+----------------------------------------------------------------------
+
+CREDITS FOR THE PICTURES: GAME (groups 6, 9 and 10)
+
+47 new words: 34 have a pair of pictures, 13 have an animated SVG drawing. Two words in
+"Real-time light and shadows" (contact shadows, planar reflection) keep their pictures
+from the first version. The drawings are our own too, made with a small Python script.
+
+Everything in the new pictures is our own work, built from code for this page:
+- the little courier with the straw hat, the cottages, trees, windmill, sheep, race cars
+  and track, toy plane, rocket, dinosaur, wooden puppet, clay pots, street, rooms,
+  potion shelf, cake, fish, hexagon world and all other models;
+- all surfaces and textures (shaders);
+- the shadow maps, cascaded shadows, SSAO and screen-space reflections: small programs of
+  our own, on top of our own Blender renders;
+- the pixel art (tile map, sprite sheet, side-scrolling layers): made from our own small
+  renders and code;
+- the picture errors: made on purpose (few samples, small shadow maps, wrong bias,
+  few colour steps, strong JPEG compression and so on).
+
+Scenes from the first category that were used again: the forest (volumetric fog), the
+valley (third-person camera), the coast (ghosting), the toy robot (clipping) and the
+bicycle (aliasing).
+
+Tools: Blender 5.3 (Cycles), Python, NumPy, OpenCV, Pillow.
+No downloaded models, textures, photos or sky pictures were used.
+
+----------------------------------------------------------------------
+
+CREDITS FOR THE PICTURES: MATERIALS, TEXTURES AND PATTERNS, ENVIRONMENTS AND
+GEOMETRY (groups 1, 2 and 7)
+
+43 of the 54 words in these three categories have pictures made in Blender
+(Cycles): 86 pictures. The other 11 words have drawings (SVG). The drawings,
+all models but one, all surfaces and all landscapes are our own work, built
+from code for this page.
+
+One free model was used:
+
+1. Horse Statue 01 by Rico Cilliers, Poly Haven, licence CC0 (public domain)
+   https://polyhaven.com/a/horse_statue_01
+   Used in: Wireframe. Shape only, with our own clay and lines.
+
+For soft room light and reflections, eleven pairs use small lighting pictures
+that are part of Blender. They were made by Greg Zaal, Poly Haven, licence CC0:
+
+2. Interior, from https://polyhaven.com/a/hotel_room
+3. Courtyard, from https://polyhaven.com/a/courtyard
+4. Studio, probably from https://polyhaven.com/a/studio_small_01 (Blender's own
+   licence file says "probably")
+   Used in: PBR, Roughness, Metalness, Transmission, Index of refraction,
+   Refraction, Iridescence, Patina, UV mapping, Subdivision surface, Bevel.
+
+CC0 means that no credit is required; this list is here to be open about it.
+
+No other downloaded models, textures, photos or sky pictures were used.

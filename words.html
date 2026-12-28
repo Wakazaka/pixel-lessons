@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graphics Vocabulary · Pixel Lessons</title>
+  <meta name="description" content="Graphics Vocabulary: 246 professional words for light, materials, camera and more. Each one with a plain explanation, a picture or a drawing, and a ready line to copy.">
+  <meta property="og:title" content="Graphics Vocabulary · Pixel Lessons">
+  <meta property="og:description" content="246 professional words for better pictures, each with a plain explanation, a picture or a drawing and a ready line to copy.">
+  <meta property="og:image" content="words/cover.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="words.css">
+</head>
+<body class="words-page">
+  <a class="skip" href="#list">Skip to the words</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav solid" id="top">
+    <a class="brand" href="index.html" aria-label="Pixel Lessons home">
+      <img src="avatar.png" alt="" width="40" height="40">
+      <span>PIXEL<b>LESSONS</b></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="links">
+        <li><a href="index.html#latest">Latest</a></li>
+        <li><a href="index.html#skills">Free skills</a></li>
+        <li><a href="index.html#guides">Free guides</a></li>
+        <li><a href="index.html#prompts">Prompt lab</a></li>
+        <li><a class="on" href="words.html" aria-current="page">Vocabulary</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-lime nav-cta" data-href="channel" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Subscribe
+    </a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <section class="w-hero">
+      <canvas class="w-grid" aria-hidden="true"></canvas>
+      <div class="w-hero-in">
+        <p class="eyebrow">Free word list</p>
+        <h1>GRAPHICS <span class="hl">VOCABULARY</span></h1>
+        <p class="sec-sub">A picture dictionary of the words that artists and filmmakers use. Drag the line on a picture, or look at the small drawing, and you see what a word does. Then copy a ready line for your own prompt.</p>
+      </div>
+    </section>
+
+    <section class="w-list" id="list" tabindex="-1">
+      <div class="w-tools">
+        <label class="search w-search"><span class="sr">Search the words</span><input id="q" type="search" placeholder="Search, like rim light" autocomplete="off" spellcheck="false"></label>
+        <p class="w-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="w-chips" role="group" aria-label="Show one category"></div>
+      <div class="w-cards"></div>
+      <div class="w-empty" hidden><b>No word found.</b> Try a shorter one, or <button type="button" class="w-reset">show all words</button>.</div>
+    </section>
+
+    <section class="cta-band in">
+      <img class="cta-mascot" src="mascot.png" alt="">
+      <div>
+        <h2>14 STYLE SKILLS IN PROGRESS</h2>
+        <p>Every word lists styles that it works well in. We are making one skill for each of these 14 styles. They are not ready yet. Want one? Comment “I want it” on the YouTube video.</p>
+      </div>
+      <a class="btn btn-ink" data-href="channel" href="#" target="_blank" rel="noopener">Go to YouTube</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="brand"><img src="avatar.png" alt="" width="32" height="32"><span>PIXEL<b>LESSONS</b></span></div>
+    <p>Free AI tools, tested so you don't have to.</p>
+    <p class="small">All pictures and drawings on this page are our own work. The explanations are written in our own words.</p>
+  </footer>
+
+  <dialog class="w-big" aria-labelledby="big-name">
+    <div class="w-big-in">
+      <div class="ba big">
+        <img class="ba-with" alt="" width="960" height="540"><img class="ba-out" alt="" width="960" height="540">
+        <span class="ba-l"></span><span class="ba-r"></span><i class="ba-line"><b></b></i>
+        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare without and with">
+      </div>
+      <div class="art big" hidden></div>
+      <div class="w-big-body">
+        <div class="w-top"><div><p class="w-group"></p><h2 id="big-name" tabindex="-1"></h2></div><button class="copy w-link" type="button">Copy link</button></div>
+        <p class="w-text"></p>
+        <div class="w-line"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="t" d="M2 3h20v18H2z"/><path d="M5.500 7.200L7 5.700l5.800 5.800L7 17.300l-1.500-1.500 4.300-4.300zM13 15.500h6v2.200h-6z"/></svg><p class="w-prompt" id="big-prompt"></p><button class="copy" type="button">Copy prompt</button></div>
+        <p class="w-tip" hidden><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500a7.500 7.500 0 0 1 4 13.800V17H8v-1.700a7.500 7.500 0 0 1 4-13.800z"/><path class="t" d="M8 18.500h8V20l-2 2.500h-4L8 20z"/></svg>Tip</b><span></span></p>
+        <div class="w-styles"><p><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="t" d="M9 14l-3 1c-3 1-2 4-5 5 3 3 9 3 10-1.500l.500-2z"/><path d="M20 1.500c1.500-.500 3 1 2.500 2.500L14 16l-4-4z"/></svg>Works well in</p><ul class="chips"></ul></div>
+        <p class="w-soon">The skills for these styles are still in progress. Want one? Comment <b>I want it</b> on the YouTube video.</p>
+      </div>
+      <button class="w-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></button>
+      <div class="w-nav"><button class="w-prev" type="button">← Previous</button><span class="w-pos"></span><button class="w-next" type="button">Next →</button></div>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="words.js"></script>
+</body>
+</html>
