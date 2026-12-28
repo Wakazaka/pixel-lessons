@@ -4,7 +4,7 @@
 // ============================================================
 window.SITE = {
   channelUrl: "https://www.youtube.com/@Pixel_lessons?sub_confirmation=1",
-  latestVideoUrl: "https://www.youtube.com/@Pixel_lessons/videos",
+  latestVideoUrl: "https://www.youtube.com/watch?v=mR0RPUY6mXg",
   statsCode: "pixellessons",
 };
 
